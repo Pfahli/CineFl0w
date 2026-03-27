@@ -1,0 +1,16 @@
+# Data files (auto-generated, contain passwords)
+data/config.json
+
+# Uploaded files
+public/uploads/logos/*
+public/uploads/posters/*
+!public/uploads/logos/.gitkeep
+!public/uploads/posters/.gitkeep
+
+# Data events (user data)
+data/events/*
+!data/events/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db

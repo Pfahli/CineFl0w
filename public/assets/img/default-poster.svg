@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240" width="160" height="240">
+  <rect width="160" height="240" fill="#1a1a26"/>
+  <!-- Film strip top -->
+  <rect x="0" y="0" width="160" height="18" fill="#12121a"/>
+  <rect x="6"  y="4" width="16" height="10" rx="2" fill="#2a2a3a"/>
+  <rect x="30" y="4" width="16" height="10" rx="2" fill="#2a2a3a"/>
+  <rect x="54" y="4" width="16" height="10" rx="2" fill="#2a2a3a"/>
+  <rect x="78" y="4" width="16" height="10" rx="2" fill="#2a2a3a"/>
+  <rect x="102" y="4" width="16" height="10" rx="2" fill="#2a2a3a"/>
+  <rect x="126" y="4" width="16" height="10" rx="2" fill="#2a2a3a"/>
+  <!-- Film strip bottom -->
+  <rect x="0" y="222" width="160" height="18" fill="#12121a"/>
+  <rect x="6"  y="226" width="16" height="10" rx="2" fill="#2a2a3a"/>
+  <rect x="30" y="226" width="16" height="10" rx="2" fill="#2a2a3a"/>
+  <rect x="54" y="226" width="16" height="10" rx="2" fill="#2a2a3a"/>
+  <rect x="78" y="226" width="16" height="10" rx="2" fill="#2a2a3a"/>
+  <rect x="102" y="226" width="16" height="10" rx="2" fill="#2a2a3a"/>
+  <rect x="126" y="226" width="16" height="10" rx="2" fill="#2a2a3a"/>
+  <!-- Camera icon -->
+  <circle cx="80" cy="115" r="32" fill="none" stroke="#2a2a3a" stroke-width="2"/>
+  <circle cx="80" cy="115" r="20" fill="none" stroke="#3a3a5a" stroke-width="2"/>
+  <path d="M60 100 L60 130 L90 130 L90 110 L105 103 L105 127 L90 120 L90 130 L100 130 L100 100 Z" fill="#2a2a3a"/>
+  <!-- Simple film camera -->
+  <rect x="55" y="103" width="40" height="24" rx="4" fill="#2a2a3a"/>
+  <rect x="65" y="108" width="20" height="14" rx="7" fill="#3a3a5a"/>
+  <circle cx="75" cy="115" r="5" fill="#4a4a6a"/>
+  <polygon points="95,107 105,103 105,127 95,123" fill="#2a2a3a"/>
+  <!-- No poster text -->
+  <text x="80" y="158" font-family="system-ui,sans-serif" font-size="10" fill="#5555777" text-anchor="middle">Kein Poster</text>
+  <text x="80" y="172" font-family="system-ui,sans-serif" font-size="10" fill="#5555777" text-anchor="middle">verfügbar</text>
+</svg>

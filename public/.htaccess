@@ -1,0 +1,5 @@
+Options -Indexes
+RewriteEngine On
+
+# Block direct access to uploads (only serve via PHP if needed)
+# Allow normal file serving for CSS/JS/images
